@@ -58,3 +58,5 @@
      - `media-server`（PC端）
      - `ionic-media-plugin`（移动端）
      - `web-media-sdk`（Web端）
+  - 自测报告
+  - 接口说明
