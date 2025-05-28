@@ -34,7 +34,7 @@
 | 7 | Android原生插件开发 |  |  |
 | 7.0 | RTSP拉流 | ffmpeg | 1天 |
 | 7.1 | H264硬解码 | MediaCodec| 2天 |
-| 7.2 | 音频解码渲染 | AAudio/OpenSL ES | 2天 |
+| 7.2 | 视频解码渲染 | AAudio/OpenSL ES | 1.5天 |
 | 7.3 | OpenGL ES渲染 | EGL上下文传递 | 2天 |
 | 7.4 | JPG图片保存 | 质量参数控制(95+) | 1天 |
 | 7.5 | MP4存储 | MediaMuxer同步写入 | 1.5天 |
