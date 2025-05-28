@@ -21,11 +21,11 @@
 ### PC端流媒体服务器开发
 | 任务ID | 任务描述 | 技术要点 | 耗时 |
 |--------|----------|----------|------|
-| 1 | Windows拉流(网络视频源) | FFmpeg多协议支持 | 1天 |
+| 1 | Windows拉流(网络视频源) | FFmpeg多协议支持 | 1.5天 |
 | 2 | Windows 流媒体转发 | 流媒体模块集成 | 1天 |
 | 3 | MP4音视频录制 | 分段存储/时间戳对齐 | 1.5天 |
 | 4 | 抽帧保存 | 关键帧提取/QP控制 | 0.5天 |
-| 5 | 跨平台SDK设计、github打包、测试 | CMake多平台编译/GitHub Actions | 1天 |
+| 5 | 跨平台SDK设计、github打包、测试 | CMake多平台编译/GitHub Actions | 1.5天 |
 
 ### Ionic6音视频插件开发
 | 任务ID | 任务描述 | 技术要点 | 耗时 |
@@ -38,13 +38,13 @@
 | 7.3 | OpenGL ES渲染 | EGL上下文传递 | 2天 |
 | 7.4 | JPG图片保存 | 质量参数控制(95+) | 1天 |
 | 7.5 | MP4存储 | MediaMuxer同步写入 | 1.5天 |
-| 7.6 | SDK设计、github打包、测试 | GitHub Actions  AAR包生成 | 1天 |
+| 7.6 | SDK设计、github打包、测试 | GitHub Actions  AAR包生成 | 1.5天 |
 
 ### Web端开发
 | 任务ID | 任务描述 | 技术要点 | 耗时 |
 |--------|----------|----------|------|
 | 8.1 | 拉流SDK开发 | WebRTC | 2天 |
-| 8.2 | SDK设计、github打包、测试 | GitHub Actions  | 1天 |
+| 8.2 | SDK设计、github打包、测试 | GitHub Actions  | 1.5天 |
 
 ### 联调测试
 | 任务ID | 任务描述 | 交付物 | 耗时 |
